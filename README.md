@@ -1,13 +1,13 @@
 # advancedlegalnursing.com
 
-Website for **Advanced Legal Nursing**, legal nurse consulting for attorneys.
+Website for **Advanced Legal Nursing**, nurse observers who attend defense medical exams (DMEs, also called IMEs) with the plaintiff in personal injury cases.
 
 Plain HTML and CSS, no build step and no dependencies. Any static host can serve this folder as-is.
 
 | File | What it is |
 | --- | --- |
 | `index.html` | Home page |
-| `contact.html` | "Discuss a case" form. It opens the visitor's email app with the details filled in, so no server is needed. |
+| `contact.html` | "Schedule an observer" form. It opens the visitor's email app with the details filled in, so no server is needed. |
 | `404.html` | Page-not-found |
 | `assets/styles.css` | All styling. Colors and fonts are set at the top. |
 | `assets/site.js` | Mobile menu and the email-compose form |
@@ -49,8 +49,9 @@ Import this repo, leave the build command empty, and set the publish directory t
 
 The copy avoids any claim that couldn't be verified: no years of experience, certifications, testimonials, statistics, or turnaround promises. Review and fill in:
 
-- [ ] **About you.** Name, RN license, and credentials such as LNC certification or clinical specialty. A short bio and photo help.
-- [ ] **Services.** Confirm the nine services listed and remove any you don't offer, such as billing review or expert liaison.
-- [ ] **Case types and sides.** The contact form asks whether the attorney represents plaintiff or defendant. Remove the defense option if you only work plaintiff side.
-- [ ] **Records handling.** The site promises a "secure transfer" for records. Pick the tool you'll use, such as a secure file-share link or an encrypted portal.
+- [ ] **About you.** Name, RN license, and DME/IME experience. A short bio and photo help.
+- [ ] **Services.** Confirm audio recording, meeting the client in the lobby, and testimony availability. Remove anything you don't offer.
+- [ ] **Service area.** Currently "Los Angeles and Southern California." Adjust to the counties you cover.
+- [ ] **Exams you attend.** The list covers orthopedic, neurological, neurosurgical, PM&R, pain management, and psychological exams (call first). Trim it to what you take.
+- [ ] **Legal summary.** Have an attorney you work with read the CCP § 2032.510 paragraph near the bottom of the home page.
 - [ ] **Google Business Profile.** Create one so the business shows up in Maps and local search.

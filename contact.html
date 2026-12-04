@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Discuss a Case | Advanced Legal Nursing</title>
-  <meta name="description" content="Tell us about your case: record review, medical chronologies, case screening, billing review, or defense report critique. Call (818) 930-3931.">
+  <title>Schedule a DME / IME Observer | Advanced Legal Nursing</title>
+  <meta name="description" content="Schedule a nurse observer for your client's defense medical exam (DME/IME). Send the exam details, or call (818) 930-3931.">
   <link rel="canonical" href="https://advancedlegalnursing.com/contact.html">
   <meta name="theme-color" content="#1e4a3b">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Advanced Legal Nursing">
-  <meta property="og:title" content="Discuss a Case | Advanced Legal Nursing">
+  <meta property="og:title" content="Schedule a DME / IME Observer | Advanced Legal Nursing">
   <meta property="og:url" content="https://advancedlegalnursing.com/contact.html">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,102 +25,94 @@
     <div class="wrap header-row">
       <a class="brand" href="/" aria-label="Advanced Legal Nursing home">
         <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="5" fill="#1e4a3b"/><path d="M9.5 25.5 17 8l7.5 17.5M12.3 19h9.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 28.5h16" stroke="#e3c486" stroke-width="1.6" stroke-linecap="round"/></svg>
-        <span class="brand-name">Advanced Legal Nursing<small>Legal nurse consulting</small></span>
+        <span class="brand-name">Advanced Legal Nursing<small>DME &amp; IME nurse observers</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="/#services">Services</a>
-        <a href="/#cases">Case types</a>
-        <a href="/#how-we-work">How we work</a>
+        <a href="/#why">Why an observer</a>
+        <a href="/#what-we-do">What we do</a>
+        <a href="/#exams">Exams we attend</a>
         <a href="tel:+18189303931">(818) 930-3931</a>
-        <a class="btn btn-primary" href="/contact.html" aria-current="page">Discuss a case</a>
+        <a class="btn btn-primary" href="/contact.html" aria-current="page">Schedule an observer</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <div class="wrap page-head">
-      <p class="kicker">Discuss a case</p>
-      <h1>Tell us what you're working on.</h1>
-      <p>A few details help us run a conflict check and tell you what the work will involve. When you press the button, your email app opens with everything filled in.</p>
+      <p class="kicker">Schedule an observer</p>
+      <h1>When and where is the exam?</h1>
+      <p>Fill in what you have. When you press the button, your email app opens with the details filled in. Attach the exam notice and send it, and we'll confirm coverage.</p>
     </div>
 
     <div class="wrap form-layout">
       <form class="form" data-compose
             data-to="anni@dmenurse.com"
-            data-subject="Case inquiry"
-            data-subject-fields="case_type, firm"
-            data-footer="(Sent from advancedlegalnursing.com)">
+            data-subject="DME/IME observer request"
+            data-subject-fields="client, exam_date"
+            data-footer="(Exam notice attached: yes / no)">
 
         <fieldset>
-          <legend>About you</legend>
+          <legend>Your office</legend>
           <div class="fields">
-            <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
             <div><label for="firm">Law firm</label><input id="firm" name="firm" autocomplete="organization" required></div>
-            <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-            <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+            <div><label for="attorney">Attorney of record</label><input id="attorney" name="attorney" required></div>
+            <div><label for="contact">Your name</label><input id="contact" name="contact" autocomplete="name" required></div>
+            <div><label for="contact_phone">Your phone</label><input id="contact_phone" name="contact_phone" type="tel" autocomplete="tel" required></div>
+            <div class="full"><label for="contact_email">Your email</label><input id="contact_email" name="contact_email" type="email" autocomplete="email" required></div>
           </div>
         </fieldset>
 
         <fieldset>
-          <legend>About the case</legend>
+          <legend>The exam</legend>
           <div class="fields">
+            <div><label for="exam_date">Exam date</label><input id="exam_date" name="exam_date" type="date" required></div>
+            <div><label for="exam_time">Appointment time</label><input id="exam_time" name="exam_time" type="time" required></div>
+            <div class="full"><label for="exam_address">Exam address</label><input id="exam_address" name="exam_address" autocomplete="off" required></div>
+            <div><label for="examiner">Examiner <span class="opt">(if known)</span></label><input id="examiner" name="examiner"></div>
             <div>
-              <label for="case_type">Case type</label>
-              <select id="case_type" name="case_type" required>
+              <label for="specialty">Specialty</label>
+              <select id="specialty" name="specialty" required>
                 <option value="">Select…</option>
-                <option>Motor vehicle / trucking</option>
-                <option>Premises liability</option>
-                <option>Medical malpractice</option>
-                <option>Elder abuse / neglect</option>
-                <option>Wrongful death</option>
-                <option>Product liability</option>
-                <option>Other</option>
+                <option>Orthopedics</option>
+                <option>Neurology</option>
+                <option>Neurosurgery</option>
+                <option>Physical medicine &amp; rehabilitation</option>
+                <option>Pain management</option>
+                <option>Psychiatry / psychology</option>
+                <option>Other / not sure</option>
               </select>
             </div>
+            <div class="full">
+              <label for="scope">Limits on scope <span class="opt">(optional)</span></label>
+              <textarea id="scope" name="scope" placeholder="E.g., stipulation limits the exam to the lumbar spine."></textarea>
+              <p class="hint">Anything from the notice, stipulation, or order we should watch for, and how your firm wants scope problems handled.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your client</legend>
+          <div class="fields">
+            <div><label for="client">Client name</label><input id="client" name="client" required></div>
+            <div><label for="client_phone">Client phone <span class="opt">(optional)</span></label><input id="client_phone" name="client_phone" type="tel"></div>
             <div>
-              <label for="side">You represent</label>
-              <select id="side" name="side">
-                <option>Plaintiff</option>
-                <option>Defendant</option>
-                <option>Other</option>
+              <label for="interpreter">Interpreter</label>
+              <select id="interpreter" name="interpreter">
+                <option>Not needed</option>
+                <option>Yes, defense is providing one</option>
+                <option>Yes, we are providing one</option>
+                <option>Yes, not yet arranged</option>
               </select>
             </div>
-            <div class="full"><label for="parties">Parties, for a conflict check</label><input id="parties" name="parties" placeholder="E.g., Smith v. Acme Trucking; treating facility names"></div>
-            <div>
-              <label for="service">What you need</label>
-              <select id="service" name="service" required>
-                <option value="">Select…</option>
-                <option>Case screening / merit review</option>
-                <option>Medical chronology</option>
-                <option>Prior conditions / gaps / causation issues</option>
-                <option>Medical billing review</option>
-                <option>Defense report critique</option>
-                <option>Deposition or trial support</option>
-                <option>Expert identification</option>
-                <option>Demand / mediation support</option>
-                <option>Not sure yet</option>
-              </select>
-            </div>
-            <div>
-              <label for="pages">Approx. pages of records <span class="opt">(optional)</span></label>
-              <select id="pages" name="pages">
-                <option>Not sure</option>
-                <option>Under 500</option>
-                <option>500–2,000</option>
-                <option>2,000–5,000</option>
-                <option>Over 5,000</option>
-              </select>
-            </div>
-            <div><label for="deadline">Deadline <span class="opt">(if any)</span></label><input id="deadline" name="deadline" type="date"></div>
-            <div><label for="deadline_for">Deadline is for <span class="opt">(optional)</span></label><input id="deadline_for" name="deadline_for" placeholder="E.g., mediation, expert disclosure"></div>
-            <div class="full"><label for="details">Anything else we should know</label><textarea id="details" name="details" placeholder="A short description of the case and the medical questions you have."></textarea></div>
+            <div><label for="language">Language <span class="opt">(if interpreter)</span></label><input id="language" name="language"></div>
+            <div class="full"><label for="notes">Anything else <span class="opt">(optional)</span></label><textarea id="notes" name="notes" placeholder="Mobility needs, transportation, case caption…"></textarea></div>
           </div>
         </fieldset>
 
         <div class="form-actions">
           <button class="btn btn-primary" type="submit">Open email with these details</button>
-          <p>Please don't include medical records or protected health information here. We'll set up a secure transfer.</p>
+          <p>Please don't attach medical records.</p>
         </div>
 
         <div class="compose-result" role="status" aria-live="polite">
@@ -132,15 +124,19 @@
 
       <aside class="aside" aria-label="Other ways to reach us">
         <div class="panel">
-          <h3>Prefer to talk?</h3>
-          <p>Call to discuss a case or a deadline.</p>
+          <h3>Exam this week?</h3>
+          <p>Call. It's the fastest way to confirm coverage.</p>
           <a class="big-phone" href="tel:+18189303931">(818) 930-3931</a>
           <p style="margin:0"><a href="mailto:anni@dmenurse.com">anni@dmenurse.com</a></p>
         </div>
         <div class="panel">
-          <h3>Defense exam coming up?</h3>
-          <p>Our sister practice sends a nurse observer to defense medical exams.</p>
-          <p style="margin:0"><a href="https://dmenurse.com/request.html">Request a DME observer &rarr;</a></p>
+          <h3>Helpful to have</h3>
+          <ul>
+            <li>The exam notice</li>
+            <li>Any stipulation or order on scope</li>
+            <li>Your client's best phone number</li>
+            <li>Interpreter details</li>
+          </ul>
         </div>
       </aside>
     </div>
