@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://advancedlegalnursing.com/sitemap.xml
