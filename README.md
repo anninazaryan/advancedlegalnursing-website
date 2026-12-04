@@ -24,9 +24,9 @@ Then open http://localhost:8000.
 
 ## Contact details
 
-The phone number `(818) 930-3931` and email `anni@dmenurse.com` appear in `index.html`, `contact.html`, and `404.html`. The form's destination address is set in the `data-to` attribute in `contact.html`.
+The phone number `(818) 930-3931` and email `scheduling@dmenurse.com` appear in `index.html` and `contact.html`. The form's destination address is set in the `data-to` attribute in `contact.html`.
 
-If you add `advancedlegalnursing.com` as an alias domain in Google Workspace (see the dmenurse-website README), search and replace `anni@dmenurse.com` with `anni@advancedlegalnursing.com` across these files.
+`scheduling@dmenurse.com` is an alias of the `anni@dmenurse.com` Google Workspace mailbox. The email setup steps are in the dmenurse-website README.
 
 ## Put the site live
 
